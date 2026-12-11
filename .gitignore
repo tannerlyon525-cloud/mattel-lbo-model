@@ -1,0 +1,4 @@
+model/Mattel_LBO_Model_src.xlsx
+__pycache__/
+*.pyc
+.~lock*

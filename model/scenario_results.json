@@ -1,0 +1,26 @@
+[
+ {
+  "scenario": "Base",
+  "irr": 0.158446968444781,
+  "moic": 2.08631935428489,
+  "exit_ebitda": 1048.20199424701,
+  "exit_mult": 10.2512051910265,
+  "exit_net_debt_x": 1.32891250943007
+ },
+ {
+  "scenario": "Downside: 1% growth, margin flat at LTM 13.7%, exit 1.0x below entry",
+  "irr": 0.0416302757762246,
+  "moic": 1.22621880628711,
+  "exit_ebitda": 800.668535842003,
+  "exit_mult": 9.25120519102652,
+  "exit_net_debt_x": 2.38596287856024
+ },
+ {
+  "scenario": "Management-style upside: margin back to FY24 peak 17.5% by FY2031",
+  "irr": 0.178964323783569,
+  "moic": 2.27773563483953,
+  "exit_ebitda": 1111.72938783774,
+  "exit_mult": 10.2512051910265,
+  "exit_net_debt_x": 1.0669299520396
+ }
+]
